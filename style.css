@@ -1,0 +1,223 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background: #0f172a;
+    color: #fff;
+    line-height: 1.6;
+  }
+  
+  /* Navbar */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: rgba(0,0,0,0.6);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #e11d48;
+  }
+  
+  .navbar ul {
+    display: flex;
+    list-style: none;
+  }
+  
+  .navbar ul li {
+    margin-left: 20px;
+  }
+  
+  .navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  .navbar ul li a:hover {
+    color: #e11d48;
+  }
+  
+  .btn {
+    background: #e11d48;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  .btn:hover {
+    background: #be123c;
+  }
+  
+  /* Hero */
+  .hero {
+    text-align: center;
+    padding: 150px 20px 80px;
+    background: url('https://source.unsplash.com/1600x900/?mountains,dark') no-repeat center center/cover;
+  }
+  
+  .hero-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #e11d48;
+    margin-bottom: 20px;
+  }
+  
+  .hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+  
+  .hero p {
+    font-size: 18px;
+    color: #cbd5e1;
+  }
+  
+  .scroll {
+    display: block;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #e11d48;
+  }
+  
+  /* About */
+  .about {
+    padding: 80px 10%;
+    background: #1e293b;
+  }
+  
+  .about-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: nowrap; /* jangan biarkan turun ke bawah */
+  }
+  
+  .about-img {
+    width: 400px;
+    flex-shrink: 0;
+    border-radius: 15px; /* sudut melengkung */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5); /* opsional: efek bayangan biar lebih elegan */
+  }
+  
+  
+  
+  .about-text {
+    flex: 1; /* biar teks menyesuaikan sisa ruang */
+    
+  }
+
+ 
+  
+  .about-text span {
+    color: #e11d48;
+  }
+  
+  .about-text ul {
+    margin: 20px 0;
+  }
+  
+  .about-text ul li {
+    margin-bottom: 8px;
+  }
+
+  .about-text-h1 {
+    text-align: left;
+    font-weight: normal; /* opsional */
+    line-height: 1.6;
+    max-width: 1200px; 
+    margin-left: 150px;   /* batas lebar teks */
+    /* margin: 0 auto;     otomatis kasih ruang kiri & kanan */
+  }
+  
+
+  .about-text-h1 span{
+    color: #e11d48;
+  }
+  
+  /* Services */
+  .services {
+    padding: 80px 10%;
+    text-align: center;
+  }
+  
+  .services h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+  }
+  
+  .services span {
+    color: #e11d48;
+  }
+  
+  .service-boxes {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .service-card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    width: 280px;
+    transition: 0.3s;
+  }
+.service-card-1 {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    width: 700px;   /* perbesar dari 280px ke 400px */
+    transition: 0.3s;
+  }
+  
+  .service-card:hover {
+    transform: translateY(-5px);
+    border: 1px solid #e11d48;
+  }
+  
+  .service-card h3 {
+    margin-bottom: 10px;
+    color: #e11d48;
+  }
+  
+  footer {
+    background: #1e293b;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .footer-social {
+    margin-top: 15px;
+  }
+  
+  .social-list {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;       /* biar kalau kepanjangan bisa turun baris */
+    justify-content: center;
+    gap: 15px;             /* jarak antar item */
+  }
+  
+  .social-list span {
+    display: inline-block;
+  }
+  
+  
